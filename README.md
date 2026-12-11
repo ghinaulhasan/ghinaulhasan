@@ -1,6 +1,6 @@
 <!-- GitHub Profile README | Syed Ghina Ul Hassan -->
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Syed Ghina Ul Hassan — Full Stack Web Developer" width="100%" />
+  <img src="assets/image.png" alt="Syed Ghina Ul Hassan — Full Stack Web Developer" width="100%" />
 </div>
 
 <h1 align="center">Hi, I'm Syed Ghina Ul Hassan 👋</h1>
