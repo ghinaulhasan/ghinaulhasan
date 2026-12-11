@@ -1,30 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-<title id="title">Syed Ghina Ul Hassan — Developer Banner</title>
-<desc id="desc">Premium dark navy and electric blue developer banner with abstract circuit lines.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+<title id="title">Syed Ghina Ul Hassan — Full Stack Developer</title>
+<desc id="desc">Premium midnight-blue technology banner with electric-blue accents, GH monogram, developer branding and digital solutions.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#0b2140"/><stop offset="1" stop-color="#102f60"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
-  <radialGradient id="orb"><stop stop-color="#2563eb" stop-opacity=".32"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030817"/><stop offset=".55" stop-color="#071a35"/><stop offset="1" stop-color="#102b50"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#168bff"/><stop offset="1" stop-color="#635bff"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102d51" stop-opacity=".92"/><stop offset="1" stop-color="#071326" stop-opacity=".65"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#087dff" stop-opacity=".28"/><stop offset="1" stop-color="#087dff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#60a5fa" opacity=".24"/></pattern>
 </defs>
-<rect width="1280" height="360" rx="24" fill="url(#bg)"/>
-<circle cx="1080" cy="160" r="290" fill="url(#orb)"/>
-<g fill="none" stroke="#60a5fa" stroke-opacity=".24" stroke-width="2">
-  <path d="M800 0v65h95v50h100v-40h110v-45h175"/>
-  <path d="M850 360v-75h90v-48h115v-50h105v-70h120"/>
-  <path d="M1030 0v35h70v55h85v45h95"/>
-  <path d="M940 360v-35h70v-45h90v-55h85"/>
+<rect width="1600" height="500" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="500" rx="28" fill="url(#dots)"/>
+<circle cx="1320" cy="210" r="410" fill="url(#aura)"/>
+<path d="M0 420 C310 350 450 520 760 430 S1260 300 1600 390" fill="none" stroke="#126cff" stroke-opacity=".22" stroke-width="2"/>
+<path d="M0 438 C310 368 450 538 760 448 S1260 318 1600 408" fill="none" stroke="url(#blue)" stroke-opacity=".75" stroke-width="3" filter="url(#glow)"/>
+<g fill="none" stroke="#38bdf8" stroke-opacity=".23" stroke-width="2">
+ <path d="M1040 0v80h95v55h95v-45h115v-55h255"/><path d="M1110 500v-70h85v-55h120v-45h110v-70h175"/>
+ <path d="M1460 0v55h-55v65h-75"/><path d="M1510 500v-60h-65v-55h-90"/>
 </g>
-<g fill="#60a5fa" fill-opacity=".75">
-  <circle cx="895" cy="65" r="5"/><circle cx="995" cy="115" r="5"/><circle cx="1100" cy="35" r="5"/><circle cx="940" cy="285" r="5"/><circle cx="1055" cy="237" r="5"/><circle cx="1150" cy="182" r="5"/>
+<g fill="#38bdf8" opacity=".85"><circle cx="1135" cy="80" r="5"/><circle cx="1230" cy="135" r="5"/><circle cx="1345" cy="80" r="5"/><circle cx="1195" cy="375" r="5"/><circle cx="1315" cy="320" r="5"/><circle cx="1445" cy="265" r="5"/></g>
+<!-- monogram -->
+<rect x="66" y="91" width="270" height="270" rx="42" fill="url(#panel)" stroke="#2b83dc" stroke-opacity=".55" stroke-width="2"/>
+<rect x="79" y="104" width="244" height="244" rx="34" fill="none" stroke="#5bc9ff" stroke-opacity=".16"/>
+<path d="M125 275 L125 176 Q125 155 146 155 H208 Q249 155 249 194 Q249 225 220 235 L264 297 H216 L178 242 H166 V297 H125 Z M166 191 V208 H204 Q211 208 211 199 Q211 191 202 191 Z" fill="#f8fbff"/>
+<path d="M210 299 L274 156 H314 L250 299 Z" fill="url(#blue)" filter="url(#glow)"/>
+<path d="M104 316 H295" stroke="url(#blue)" stroke-width="4" stroke-linecap="round"/>
+<text x="201" y="397" fill="#9ecbff" font-family="Arial,Helvetica,sans-serif" font-size="15" text-anchor="middle" letter-spacing="4">BUILD • CREATE • INNOVATE</text>
+<!-- identity -->
+<text x="395" y="123" fill="#69c7ff" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="6">FULL STACK WEB DEVELOPER</text>
+<text x="390" y="205" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700">Syed Ghina</text>
+<text x="390" y="270" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700">Ul Hassan<tspan fill="#28baff">.</tspan></text>
+<rect x="394" y="294" width="86" height="5" rx="2.5" fill="url(#blue)"/>
+<text x="395" y="340" fill="#d6e4f5" font-family="Arial,Helvetica,sans-serif" font-size="24">Web Development  <tspan fill="#38bdf8">/</tspan>  E-Commerce  <tspan fill="#38bdf8">/</tspan>  Digital Solutions</text>
+<text x="395" y="382" fill="#8fa9c8" font-family="Arial,Helvetica,sans-serif" font-size="18">Turning ideas into clean, modern digital experiences.</text>
+<!-- tech tags -->
+<g font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+ <rect x="395" y="416" width="95" height="37" rx="18" fill="#0d2d50" stroke="#208ee8"/><text x="442" y="440" fill="#bce7ff">HTML / CSS</text>
+ <rect x="501" y="416" width="91" height="37" rx="18" fill="#0d2d50" stroke="#208ee8"/><text x="546" y="440" fill="#bce7ff">JAVASCRIPT</text>
+ <rect x="603" y="416" width="79" height="37" rx="18" fill="#0d2d50" stroke="#208ee8"/><text x="642" y="440" fill="#bce7ff">REACT</text>
+ <rect x="693" y="416" width="91" height="37" rx="18" fill="#0d2d50" stroke="#208ee8"/><text x="738" y="440" fill="#bce7ff">WORDPRESS</text>
+ <rect x="795" y="416" width="82" height="37" rx="18" fill="#0d2d50" stroke="#208ee8"/><text x="836" y="440" fill="#bce7ff">FLUTTER</text>
 </g>
-<rect x="74" y="66" width="5" height="224" rx="2.5" fill="url(#glow)"/>
-<text x="112" y="122" fill="#93c5fd" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="5">FULL STACK WEB DEVELOPER</text>
-<text x="108" y="190" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700">Syed Ghina Ul Hassan</text>
-<text x="112" y="232" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="22">Building modern web experiences &amp; digital solutions</text>
-<g font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600">
- <rect x="112" y="265" width="112" height="34" rx="17" fill="#123b68" stroke="#38bdf8" stroke-opacity=".55"/><text x="168" y="287" text-anchor="middle" fill="#bfdbfe">WEB DEV</text>
- <rect x="236" y="265" width="112" height="34" rx="17" fill="#123b68" stroke="#38bdf8" stroke-opacity=".55"/><text x="292" y="287" text-anchor="middle" fill="#bfdbfe">E-COMMERCE</text>
- <rect x="360" y="265" width="128" height="34" rx="17" fill="#123b68" stroke="#38bdf8" stroke-opacity=".55"/><text x="424" y="287" text-anchor="middle" fill="#bfdbfe">DIGITAL SOLUTIONS</text>
+<!-- right visual -->
+<rect x="1050" y="116" width="460" height="250" rx="24" fill="url(#panel)" stroke="#2a83db" stroke-opacity=".5" stroke-width="2"/>
+<rect x="1070" y="136" width="420" height="210" rx="15" fill="#061326" stroke="#3b9ef2" stroke-opacity=".28"/>
+<circle cx="1095" cy="158" r="5" fill="#fb7185"/><circle cx="1114" cy="158" r="5" fill="#fbbf24"/><circle cx="1133" cy="158" r="5" fill="#34d399"/>
+<g font-family="monospace" font-size="17">
+ <text x="1100" y="207" fill="#64748b">&lt;developer&gt;</text>
+ <text x="1124" y="242" fill="#7dd3fc">const <tspan fill="#e2e8f0"> vision </tspan><tspan fill="#c4b5fd">=</tspan> <tspan fill="#86efac">"Build better"</tspan><tspan fill="#e2e8f0">;</tspan></text>
+ <text x="1124" y="277" fill="#7dd3fc">create</text><text x="1180" y="277" fill="#e2e8f0">(</text><text x="1191" y="277" fill="#fcd34d">digitalSolutions</text><text x="1360" y="277" fill="#e2e8f0">);</text>
+ <text x="1100" y="316" fill="#64748b">&lt;/developer&gt;</text>
 </g>
-<text x="1165" y="318" fill="#93c5fd" font-family="Arial,Helvetica,sans-serif" font-size="14" text-anchor="end" letter-spacing="3">GHINAULHASAN</text>
+<path d="M1020 379 H1540 L1500 402 H1060 Z" fill="#0c2544" stroke="#328ce3" stroke-opacity=".7"/>
+<text x="1280" y="445" fill="#d9edff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="2">LET'S BUILD SOMETHING GREAT</text>
+<text x="1530" y="482" fill="#5e9edc" font-family="Arial,Helvetica,sans-serif" font-size="13" text-anchor="end" letter-spacing="3">GHINAULHASAN • GITHUB</text>
 </svg>
